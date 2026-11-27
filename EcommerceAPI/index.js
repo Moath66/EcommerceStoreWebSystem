@@ -29,8 +29,8 @@ mongoose.connect(process.env.Mongo_Url)
 .then(() =>{
   console.log('Database Connected successfully!')
   app.listen(process.env.port || 4000,()=>{
-    console.log(" server is running s on 3000");
+    console.log(" server is running s on 4000");
    })
 }
 )
-.catch(() => console.log('Databases connection failed'));
+.catch(() => console.log('Databases connection failed',error));
